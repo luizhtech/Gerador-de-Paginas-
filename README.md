@@ -1,11 +1,11 @@
 
-# 🤖 AI Landing Page Generator
+#  AI Landing Page Generator
 
 An AI-powered web application that generates customized landing pages from natural language prompts.
 
 The project explores how artificial intelligence can simplify website creation by turning user instructions into customized web pages.
 
-## ✨ About the Project
+##  About the Project
 
 AI Landing Page Generator is a web application developed to experiment with AI-powered website generation.
 
@@ -13,7 +13,7 @@ Users can describe the type of page they want to create, and the application use
 
 This project is part of my journey as a developer, combining web development, backend fundamentals, and AI integration.
 
-## 🚀 Features
+##  Features
 
 - 🤖 AI-powered landing page generation
 - 💬 Natural language prompts
